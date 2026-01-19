@@ -1,0 +1,5 @@
+Q1In Java, a class can inherit from more than one class directly?(T/F)
+Q2)The private access modifier is used to hide data from direct access?(T/F)
+Q3)ArrayList has a fixed size once it is created?(T/F)
+Q4)Method overriding is an example of polymorphism?(T/F)
+Q5)The nextLine() method of Scanner reads only one character?(T/F)

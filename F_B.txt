@@ -1,0 +1,5 @@
+Q1)The keyword used to create an object in Java is ______.
+Q2)The process of hiding data using private variables is called ______.
+Q3)The method used to read a complete line from the keyboard using Scanner is ______.
+Q4)In Java, the keyword used to inherit a class is ______.
+Q5)An ArrayList can grow in size dynamically, but an ______ has a fixed size.

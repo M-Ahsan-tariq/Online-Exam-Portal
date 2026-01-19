@@ -1,0 +1,25 @@
+Q1)Which keyword is used to create an object in Java?
+A.class
+B.object
+C.new
+D.create
+Q2)Which of the following is the correct file extension for a Java program?
+A.class
+B.java
+C.exe
+D.jar
+Q3)Which method is the entry point of a Java program?
+A.start()
+B.run()
+C.main()
+D.init()
+Q4)Which keyword is used to inherit a class in Java?
+A)implements
+B)inherit
+C)extends
+D)super
+Q5)Which data structure allows dynamic size in Java?
+A)Array
+B)ArrayList
+C)char
+D)String
